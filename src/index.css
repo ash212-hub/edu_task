@@ -1,0 +1,53 @@
+ @import "tailwindcss";
+
+ @layer base {
+     body {
+         font-family: 'Rubik', sans-serif;
+     }
+ }
+
+ @layer utilities {
+
+     /* Typography */
+     .text-r13 {
+         @apply text-[13px] leading-4.25 font-normal;
+     }
+
+     .text-r14 {
+         @apply text-[14px] leading-4.25 font-normal;
+     }
+
+     .text-m16 {
+         @apply text-[16px] leading-4.25 font-medium;
+     }
+
+     .text-m28 {
+         @apply text-[28px] leading-9 font-medium;
+     }
+
+     /* Colors */
+     .text-purple-brand {
+         @apply text-[#6C25FF];
+     }
+
+     .text-error {
+         @apply text-[#DD4A3D];
+     }
+
+     .text-dark {
+         @apply text-[#1D2226];
+     }
+ }
+
+ /* Removes the default Ant Design blue glow to keep it clean */
+ .ant-input-affix-wrapper:focus,
+ .ant-input-affix-wrapper-focused,
+ .ant-input:focus {
+     box-shadow: none !important;
+     outline: none !important;
+ }
+
+ /* Ensures the label is visible above the AntD input wrapper */
+ .ant-form-item-control-input {
+     position: static !important;
+ }
